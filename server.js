@@ -7,7 +7,7 @@ app.use(express.json());
 
 // IN-MEMORY DATABASE
 let competitors = [
-    { id: "1", title: "Grade 12 - Maths", votes: 0, image: "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=300&q=80" },
+    { id: "1", title: "Grade 12 - Maths", votes: 0, image: "https://images.unsplash.com/phot643f363?auto=format&fit=crop&w=300&q=80" },
     { id: "2", title: "Grade 12 - BIo", votes: 0, image: "https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=300&q=80" },
     { id: "3", title: "Grade 12- Tech", votes: 0, image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=300&q=80" },
     { id: "3", title: "Grade 12- Commerce", votes: 0, image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=300&q=80" }
